@@ -1,4 +1,3 @@
-# Integration
 After followed the installation, the next step is integrate the component in your project.
 
 For a basic integration, is just necessary call `fielupload` in your template file. Follow it:
